@@ -3,6 +3,7 @@ import "./App.css";
 import { TaskFilters } from "./components/TaskFilters";
 import { TaskForm } from "./components/TaskForm";
 import { TaskList } from "./components/TaskList";
+import { TaskStats } from "./components/TaskStats";
 import { useTasks } from "./hooks/useTasks";
 import type { TaskFilter } from "./types/task";
 
@@ -20,6 +21,7 @@ function App() {
     <main>
       <h1>Task Manager</h1>
       <TaskForm onAdd={addTask} />
+      <TaskStats tasks={tasks} />
       <TaskFilters selected={filter} onChange={setFilter} />
       <TaskList
         tasks={filteredTasks}
