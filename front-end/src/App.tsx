@@ -1,16 +1,23 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import "./App.css";
+import { TaskForm } from "./components/TaskForm";
+import { TaskList } from "./components/TaskList";
+import { useTasks } from "./hooks/useTasks";
 
 function App() {
+  const { tasks, addTask, editTask, deleteTask, toggleTask } = useTasks();
 
   return (
-    <>
-    <h1 className='text-red-800' >bookanews</h1>
-    </>
-  )
+    <main>
+      <h1>Task Manager</h1>
+      <TaskForm onAdd={addTask} />
+      <TaskList
+        tasks={tasks}
+        onToggle={toggleTask}
+        onDelete={deleteTask}
+        onEdit={editTask}
+      />
+    </main>
+  );
 }
 
-export default App
+export default App;
