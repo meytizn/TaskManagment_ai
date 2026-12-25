@@ -1,3 +1,4 @@
+@review-effort
 Review the complete Task Manager project.
 
 Check:
