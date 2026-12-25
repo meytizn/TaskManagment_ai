@@ -13,7 +13,11 @@ const filters: { value: TaskFilter; label: string }[] = [
 
 export function TaskFilters({ selected, onChange }: TaskFiltersProps) {
   return (
-    <div className="flex flex-wrap gap-2" aria-label="Task filters">
+    <div
+      className="flex flex-wrap gap-2"
+      role="group"
+      aria-label="Task filters"
+    >
       {filters.map((filter) => {
         const isActive = selected === filter.value;
         return (

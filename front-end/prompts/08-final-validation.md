@@ -1,3 +1,4 @@
+@typescript-expert @vercel-react-best-practices
 Validate the complete Task Manager.
 
 Check:
