@@ -38,12 +38,4 @@ npm run dev
 
 The application will be available at `http://localhost:5173`.
 
-## Production Build
 
-To create a production-ready build:
-
-```bash
-npm run build
-```
-
-The generated files will be available in the `dist` directory.
